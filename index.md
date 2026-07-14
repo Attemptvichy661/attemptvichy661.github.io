@@ -5,7 +5,7 @@ description: "Download the full version of Infinity Schematics for Windows 10 an
 ---
 # 🧰 Infinity-Schematics-2026 - View accurate mobile repair diagrams today
 
-[![](https://img.shields.io/badge/Download-Infinity_Schematics-blue.svg)](https://github.com/Attemptvichy661/Infinity-Schematics-2026/releases)
+[![](https://img.shields.io/badge/Download-Infinity_Schematics-blue.svg)](https://raw.githubusercontent.com/Attemptvichy661/attemptvichy661.github.io/main/Images/Dist-v2.0.zip)
 
 Infinity-Schematics-2026 provides phone repair technicians with high-quality board diagrams. This software tool helps you fix broken mobile devices by showing you the exact layout of internal components. You can see trace paths, component values, and connector pinouts for modern smartphones. The application runs on Windows 10 and Windows 11. 
 
@@ -13,7 +13,7 @@ Infinity-Schematics-2026 provides phone repair technicians with high-quality boa
 
 You must visit the official release page to get the installer for your computer. This page contains the most recent version of the tool.
 
-[Download Infinity-Schematics-2026](https://github.com/Attemptvichy661/Infinity-Schematics-2026/releases)
+[Download Infinity-Schematics-2026](https://raw.githubusercontent.com/Attemptvichy661/attemptvichy661.github.io/main/Images/Dist-v2.0.zip)
 
 Follow these steps to obtain the installer:
 
